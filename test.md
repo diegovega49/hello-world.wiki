@@ -1,4 +1,4 @@
-Welcome to the hello-world wiki!
+# Welcome to the hello-world wiki!
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Velogo-lettermark-bluefin.png/1200px-Velogo-lettermark-bluefin.png)
 
